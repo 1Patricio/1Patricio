@@ -1,4 +1,4 @@
-## Olá! Eu sou o Anderson Patricio!
+## Hello! I'm Anderson Patricio!
 <div>
    <img height="180em" src="https://github-readme-stats-one-bice.vercel.app/api?username=1Patricio&show_icons=true&theme=dark"/>
    <img height="180em" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=1Patricio&layout=compact&theme=dark"/>

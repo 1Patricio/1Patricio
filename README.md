@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Anderson+Patricio!+👋;Full+Stack+Developer;C%23+%7C+Java+%7C+JavaScript+%7C+Flutter)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Anderson+Patricio!+👋;Full+Stack+Developer;Vue.js+%7C+Node.js+%7C+TypeScript)](https://git.io/typing-svg)
 
 [![Capsule Render](https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=header)](https://github.com/kyechan99/capsule-render)
 
@@ -10,10 +10,9 @@
 
 ### 👨‍💻 About Me
 
-- 💼 Full Stack Developer
-- 🚀 Passionate about building scalable and clean applications
-- 🌱 Always learning new technologies
-- 📫 Reach me at **andersongpatricio@hotmail.com**
+- 💼 Full Stack Developer with 3 years of experience, focused on **Vue.js** and **Node.js** with TypeScript
+- 🔌 Experience with real-time hardware integrations using WebSocket and REST APIs
+- 📫 Reach me at **an.goularte@gmail.com**
 
 ---
 
@@ -21,7 +20,7 @@
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=cs,java,spring,js,ts,react,vue,flutter,dart,git,docker&perline=6)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ts,js,vue,nodejs,nestjs,react,flutter,dart,java,spring,cs,git,docker&perline=7)](https://skillicons.dev)
 
 </div>
 

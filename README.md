@@ -10,8 +10,9 @@
 
 ### 👨‍💻 About Me
 
-- 💼 Full Stack Developer with 3 years of experience, focused on **Vue.js** and **Node.js** with TypeScript
-- 🔌 Experience with real-time hardware integrations using WebSocket and REST APIs
+- 💼 Full Stack Developer
+- 🚀 Passionate about building scalable and clean applications
+- 🌱 Always learning new technologies
 - 📫 Reach me at **an.goularte@gmail.com**
 
 ---
